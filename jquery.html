@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <script src="https://code.jquery.com/jquery-4.1.0.min.js" integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+        <script>
+            $(document).ready(function()
+            {
+                $("#chngtxt").click(function()
+                {
+                    $("#heading").text("Welcome on my page");
+                });
+
+                $("#chngclr").click(function()
+                {
+                    $("body").css("background-color"," orange");
+                });
+
+                $("#btnhide").click(function()
+                {
+                    $("#image").hide();
+                });
+
+                $("#btnshow").click(function()
+                {
+                    $("#image").show();
+                });
+
+                
+                $("#btnon").click(function()
+                {
+                    $("#off").hide();
+                    $("#on").show();
+                });
+
+
+                $("#btnoff").click(function()
+                {
+                    $("#on").hide();
+                    $("#off").show();
+                });
+            });
+        </script>
+    </head>
+    <body>
+        <h1 id="heading">good morning everyone</h1>
+        <img src="./image/images (3).jpg" alt="" id="image"><br><br>
+        <button id="chngtxt">change text</button>
+        <button id="chngclr">change color</button>
+        <button id="btnhide">hide</button>
+
+        <button>Click me</button><br>
+        <img src="./image/off bulb.jpg" alt="" style="height: 200px;" id="off">
+        <img src="./image/on bulb.avif" alt="" style="height: 200px;" id="on"><br>
+        <button id="btnon">on</button>
+        <button id="btnoff">off</button>
+
+    </body>
+</html>
